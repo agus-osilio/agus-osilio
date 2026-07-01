@@ -4,7 +4,7 @@
 
 ---
 
-# AI Automation Engineer · LLM Agents & Integration | AI Engineer · Python · FastAPI · APIs · MCP · Docker | Fintech + ops · From problem to production
+# AI Engineer / AI Automation Engineer | AI Agents · MCP · n8n · Python · FastAPI · Docker | Open-source: Claude Code, Ollama, NVIDIA NIM | Fintech & IT Ops background | From real problem to production · Remote (US/LATAM)
 
 Hi! 👋 I'm Agustín. I build tools that work, end-to-end, with AI as the main lever. When I face a problem, I break it down, design the architecture, and work it through until it runs in production, including the debugging and iteration.
  
