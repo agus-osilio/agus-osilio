@@ -1,73 +1,111 @@
 <div align="center">
-  <img src="./building.png" width="500"/>
+  <img src="./building.png" width="500" alt="Building with AI · Buenos Aires, AR" />
 </div>
 
----
+# Hi, I'm Agustín 👋
 
-# AI Engineer / AI Automation Engineer | AI Agents · MCP · n8n · Python · FastAPI · Docker | Open-source: Claude Code, Ollama, NVIDIA NIM | Fintech & IT Ops background | From real problem to production · Remote (US/LATAM)
+I'm an **Applied AI Engineer** based in **Buenos Aires, Argentina**. I build AI agents, LLM infrastructure, and API integrations in Python.
 
-Hi! 👋 I'm Agustín. I build tools that work, end-to-end, with AI as the main lever. When I face a problem, I break it down, design the architecture, and work it through until it runs in production, including the debugging and iteration.
- 
-I combine technical depth with business context to ship complete solutions: from automations to conversational agents, generative AI pipelines, and tools that solve real problems.
+I like digging into the technical details of a problem before jumping to a solution. I'm especially interested in forward deployed engineering, where I can follow a project from the first API integration through to production.
 
 ---
 
-## 🔭 What I'm working on right now
+## 🔭 Independent projects
 
-Currently dedicating my time to independent **AI Tooling & Integrations** projects, pushing the boundaries of what can be built with today's AI tools:
+### 🔀 [NVIDIA NIM proxy for Claude Code](https://github.com/agus-osilio/nvidia-nim-proxy-for-claude-code)
 
-- 🤖 **End-to-end AI bots & agents** with Claude Code and Cowork, integrating REST APIs, WebSockets, and RSS
-- 🔀 **LLM routing** (Ollama, NIM) for multi-agent environments with bidirectional communication via Slack + n8n
-- 🖐️ **Real-time gesture control** for Windows — Python + MediaPipe + Win32 API, with FSM, debounce, and EMA smoothing
-- 🎨 **Generative AI pipelines** in ComfyUI — image and video generation, LoRA training, Flux, Wan 2.2, Qwen
-- 🗄️ **Conversational database analysis** via MCP/DBHub
+I built an open-source **LLM API proxy** that lets you use NVIDIA NIM models without modifying Claude Code. It translates between the Anthropic and OpenAI API formats using FastAPI and httpx.
+
+I tested streaming and tool calls end to end in Claude Code. The proxy also handles image inputs, retries rate-limited requests, and tracks token usage and costs.
+
+### 🧾 Electronic invoicing for a Tiendanube store
+
+An online store runs my **n8n** workflow every week in production. It connects Tiendanube and Google Sheets to ARCA, Argentina's tax authority, and has issued **more than 300 invoices**.
+
+What happens if the store runs it twice? The workflow skips orders that already have an invoice. For new paid orders, it checks the buyer's identity and tax status before issuing the invoice and emailing it as a PDF.
+
+### 🗄️ A Slack agent for PostgreSQL
+
+I built a Slack agent that answers plain-language questions about operational data. I connected Claude Code to PostgreSQL through DBHub using the **Model Context Protocol (MCP)**.
+
+The agent routes requests to Ollama or NVIDIA NIM. An n8n workflow running in Docker sends the answer back to Slack as a message or a file.
+
+### 🤖 Multi-agent workflows with Paperclip AI
+
+I deployed Paperclip on Linux to coordinate Claude Code and Codex agents across research, technical planning, and design reviews. For research tasks, I set up agents to check claims against source documents and flag uncertainties for human review.
+
+---
+
+## 🚀 What I'm working on right now
+
+These days, I'm splitting my time between **AI tooling** and **workflow automation**.
+
+- 🤖 Designing **multi-agent workflows** around how agents share tasks and when to bring a human in.
+- 🔀 Experimenting with **model routing** and adjusting reasoning effort to fit the task and usage limits.
+- 🔌 Working on **LLM API integrations**, especially how different providers handle streaming and tool calls.
+- ⚙️ Automating **day-to-day operations** with n8n, from checking incoming data to alerting people when something goes wrong.
 
 ---
 
 ## 🧰 Stack & Tools
 
 ```yaml
-AI & Automation:
-  - Claude Code · Cursor · VS Code
-  - Ollama · LLM Prompt Engineering
-  - ComfyUI · n8n · Custom Agents
+AI & Agents:
+  - Claude Code · Codex · Cowork · Paperclip AI
+  - Ollama · NVIDIA NIM · MCP · DBHub
+  - Model routing · Tool calling · Prompt engineering
+  - Multi-agent orchestration · Agent Client Protocol (ACP)
 
-Languages & Web Integrations:
+Languages & Development:
   - Python · SQL · JavaScript · HTML/CSS · Bash · PowerShell
-  - REST APIs · WebSockets · RSS · Webhooks
+  - Git · VS Code · Cursor · Node.js
 
-Infra & Data:
-  - MCP · Docker · Cloudflare Dashboard · SSH · AWS EC2 · Google VM Instances
-  - Metabase · Power BI · Retool
+APIs & Automation:
+  - FastAPI · httpx · Anthropic API · OpenAI API
+  - REST APIs · WebSockets · Webhooks · SSE · RSS
+  - n8n · Gotenberg · Slack · Google Sheets
 
-Ops & Product:
-  - ServiceNow · Intercom · Jira · Slack
-  - ITIL · SLA Management · QA & Testing
+Infrastructure:
+  - Linux · Docker · Docker Compose · AWS EC2 · Google VMs
+  - Cloudflare Workers · Cloudflare Tunnel · SSH · Tailscale
+
+Data & Operations:
+  - PostgreSQL · Metabase · Power BI · Retool
+  - ServiceNow · Intercom · Jira
+  - ITIL · SLA management · QA & testing
+
+Creative Tools:
+  - ComfyUI · Flux · Wan 2.2 · Qwen · LoRA training
+  - MediaPipe · Win32 API
 ```
 
 ---
 
 ## 🧭 Background
 
-My path blends disciplines, giving me a perspective that spans from technical detail to business vision:
-
 | Role | Company | Period |
 |---|---|---|
-| AI Tooling & Integrations | Independent Project | Nov 2025 – Present |
-| Back Office Lead & Product Contributor | DolarApp (Fintech / ARQ) | Apr – Nov 2025 |
-| IT Operations Analyst | Accenture | Dec 2021 – May 2024 |
+| AI Engineer | Independent projects | Nov 2025 – Present |
+| Back Office Lead, Chargebacks & KYC | DolarApp | Apr – Nov 2025 |
+| Advanced App Engineering Associate | Accenture | Oct 2023 – May 2024 |
+| Network Operations Technician | Accenture | Dec 2021 – Oct 2023 |
 
-🎓 Bachelor's in **Multimedia & Interaction Design** - UADE (UX/UI, emerging interactive technologies)
+My background is in fintech and IT operations. At **DolarApp**, I used SQL and Metabase to investigate payment disputes and handled about 240 chargebacks a month with an 80%+ win rate.
+
+At **Accenture**, I operated IBM i (AS/400) systems for two global clients, coordinated incident handoffs across teams, and built Power BI reports.
+
+🎓 I have a bachelor's degree in **Multimedia and Interaction Design** from UADE.
 
 ---
 
 ## 💬 A bit more
 
-- 📍 Buenos Aires, Argentina
+- 🖐️ I've been using Python and MediaPipe to control Windows with hand gestures in real time.
+- 🎨 I also build image and video generation workflows in ComfyUI and experiment with LoRA training.
+- 🔧 If there's an AI tool for something, I'm going to try it.
+- ⚡ I believe the most interesting time to build with AI is **right now**.
 - 🌐 Native Spanish · Advanced English
-- 🧠 I like going deep into the technical details of a problem before jumping to solutions
-- 🔧 If there's an AI tool for something, I'm going to try it
-- ⚡ I believe the most interesting moment to build with AI is **right now**
+- 📍 Buenos Aires, Argentina · Remote (US/LATAM)
 
 ---
 
