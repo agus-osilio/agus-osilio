@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./get-things-done.gif" width="500" alt="Claude Code, Codex, Grok, Antigravity, Gemini and Ollama in pixel art. Different tools. One goal. Get things done." />
+  <img src="./get-things-done.gif" width="708" alt="Claude Code, Codex, Grok, Antigravity, Gemini and Ollama in pixel art. Different tools. One goal. Get things done." />
 </div>
 
 # Hi, I'm Agustín 👋
